@@ -12,6 +12,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 * Libraries
   * [Client Web App Frameworks](#client-web-app-frameworks)
   * [Server Frameworks](#server-frameworks)
+  * [Infrastructure as Code](#infrastructure-as-code)
   * [Game Development](#game-development)
   * [Animation](#animation)
   * [Template](#template)
@@ -58,6 +59,9 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 
 ## Other Frameworks
 * [Rapid Open Hardware Development (ROHD) Framework](https://github.com/intel/rohd) - A framework for describing and verifying hardware.
+
+## Infrastructure as Code
+* [Terradart](https://github.com/nozomi-koborinai/terradart) - Type-safe infrastructure as code that synthesizes Terraform JSON and generates a typed reader for stack outputs.
 
 ## Cross-platform development
 * [universal_io](https://github.com/terrier989/universal_io) - _dart:io_ that also works in the browser.
