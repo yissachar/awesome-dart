@@ -164,6 +164,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 * [m2cgen](https://github.com/BayesWitnesses/m2cgen) - A CLI tool to transpile trained classic ML models into a native Dart code with zero dependencies.
 * [Lakos](https://pub.dev/packages/lakos) - Visualize internal library dependencies in Graphviz and detect dependency cycles.
 * [FlutterTrends](https://fluttertrends.dev/) - Daily download trends, rankings, and repository health for 20k+ Flutter packages on pub.dev.
+* [tidy_imports](https://pub.dev/packages/tidy_imports) - Sorts and groups imports to match the formatter and the `directives_ordering` lint, with a CI check and a report of import cycles, dead files and unused dependencies.
 
 ## Multithreading
 
