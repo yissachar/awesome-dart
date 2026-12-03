@@ -75,6 +75,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 
 * [Universal Tween Engine](https://github.com/xaguzman/tween-engine-dart) - A port of the original java Universal Tween Engine created by Aurelien Ribbon.
 * [Spine Dart](https://github.com/FedeOmoto/spine) - An implementation of the Esoteric Software Spine runtime.
+* [svg_animate](https://pub.dev/packages/svg_animate) - A Flutter package for animating SVG assets with simple, composable animation controls. (Author: [Treamz](https://github.com/Treamz))
 
 ## Template
 
