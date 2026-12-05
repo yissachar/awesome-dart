@@ -51,6 +51,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 * [Rikulo Stream](https://github.com/rikulo/stream) - Lightweight web server with request routing, filtering, template engine, WebSocket, MVC design pattern, and file-based static resources.
 * [Alfred](https://github.com/rknell/alfred) - Minimal ExpressJS-inspired server with routing and middlware.
 * [Dart Frog](https://github.com/VeryGoodOpenSource/dart_frog) -  A fast, minimalistic backend framework for Dart.
+* [Quadrant Server](https://github.com/Najeer-k11/quadrant_server) - Batteries-included HTTP framework with no runtime dependencies, WebSockets, validation and a fast pure-Dart HTTP/1.1 engine.
 
 ## Web Frameworks
 
