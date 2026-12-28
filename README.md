@@ -103,6 +103,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
 * [route_hierarchical](https://github.com/angular/route.dart) - Route is a client routing library for Dart that helps make building single-page web apps.
 * [Darq](https://pub.dev/packages/darq) - A port of functional LINQ from the .NET library.
 * [Basics](https://github.com/google/dart-basics) -  A Dart library containing convenient extension methods on basic Dart objects.
+* [home_project_calculators](https://github.com/instabids/home_project_calculators_dart) - Zero-dependency library of 36 residential trade geometry and material-sizing calculators plus Open Home Quote Standard (OHQS) v1 offline validators.
 
 ## Dependency Injection
 
